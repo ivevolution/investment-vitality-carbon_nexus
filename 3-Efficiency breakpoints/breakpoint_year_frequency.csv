@@ -1,0 +1,8 @@
+﻿Year,Frequency,Indicators
+2011,5,"Eff_CV, Eff_Gini, Eff_Range_Ratio, UV_Gini, UV_Range_Ratio"
+2016,4,"Eff_Range_Ratio, UV_CV, UV_Gini, UV_Range_Ratio"
+2007,3,"Eff_Range_Ratio, UV_CV, UV_Gini"
+2006,2,"Eff_CV, Eff_Gini"
+2015,2,"Eff_CV, Eff_Gini"
+2010,1,UV_CV
+2002,1,UV_Range_Ratio

@@ -1,0 +1,8 @@
+"","Type","R2","Block_Communality","Mean_Redundancy","AVE"
+"Inf_investment","Exogenous",0,0.953374536803758,0,0
+"Eco_dev_investment","Exogenous",0,0.875598030749381,0,0
+"Pub_Ser_investment","Exogenous",0,0.708678453721602,0,0
+"BENV","Endogenous",0.401459288536696,1,0.401459288536696,1
+"ECO","Endogenous",0.385288241403335,1,0.385288241403335,1
+"SOC","Endogenous",0.716009499210746,1,0.716009499210746,1
+"Carbon","Endogenous",0.625333771324707,1,0.625333771324707,1

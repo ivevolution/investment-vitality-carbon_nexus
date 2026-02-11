@@ -1,0 +1,7 @@
+﻿Indicator,Change_Point_Index,Change_Point_Year,P_Value,K_Statistic,Significance
+UV_CV,9,2010,0.0018224617077219599,-99.0,Significant
+UV_Range_Ratio,10,2011,0.01294749663657881,-84.0,Significant
+UV_Gini,10,2011,0.0027677793408726094,-96.0,Significant
+Eff_CV,10,2011,0.0015809806462399323,100.0,Significant
+Eff_Range_Ratio,10,2011,0.0015809806462399323,100.0,Significant
+Eff_Gini,10,2011,0.0015809806462399323,100.0,Significant

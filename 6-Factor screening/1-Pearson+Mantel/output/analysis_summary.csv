@@ -1,0 +1,14 @@
+﻿Analysis_Item,Value
+Total_Variables,21.0
+Left_Variables_Count,21.0
+Right_Variables_Count,3.0
+Total_Pearson_Tests,210.0
+Total_Mantel_Tests,63.0
+Mantel_Significant_p<0.01,49.0
+Mantel_Significant_p<0.05,4.0
+Mantel_Not_Significant,10.0
+Pearson_Significant_p<0.001,208.0
+Pearson_Significant_p<0.01,2.0
+Pearson_Significant_p<0.05,1.0
+Pearson_Not_Significant,9.0
+Processing_Time_Seconds,1021.8453159332275

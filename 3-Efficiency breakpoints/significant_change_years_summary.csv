@@ -1,0 +1,7 @@
+﻿Year,Number_of_Significant_Changes,Affected_Clusters,Affected_Indicators
+2007,2,"2, 3",UV_Range_Ratio
+2008,1,4,UV_Range_Ratio
+2010,2,1,"UV_CV, UV_Range_Ratio"
+2011,9,"1, 2, 4, 5","Eff_CV, Eff_Range_Ratio, UV_CV"
+2012,2,"2, 3","Eff_CV, Eff_Range_Ratio"
+2013,1,3,Eff_Range_Ratio
